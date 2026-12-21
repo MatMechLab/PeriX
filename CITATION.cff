@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use PeriX in your research, please cite the framework paper."
+title: PeriX
+type: software
+authors:
+  - family-names: Bai
+    given-names: Yang
+  - name: Materials Mechanics Lab (MMLab)
+repository-code: https://github.com/MatMechLab/PeriX
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Cai
+      given-names: Peifu
+    - family-names: Hao
+      given-names: Yingjie
+    - family-names: Li
+      given-names: Mengmeng
+    - family-names: Bai
+      given-names: Yang
+  title: >-
+    PeriX: a CPU/GPU-accelerated peridynamic differential operator framework for
+    massively parallel chemo-mechanical fracture simulation
+  journal: "Computers & Structures"
+  volume: 334
+  start: 108554
+  year: 2027
+  month: 1
+  doi: 10.1016/j.compstruc.2026.108554
+  url: https://www.sciencedirect.com/science/article/abs/pii/S004579492600458X

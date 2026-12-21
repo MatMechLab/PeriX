@@ -10,6 +10,8 @@ The command-line JSON interface is the supported public interface. This
 repository does not currently install a C++ SDK or promise API stability for
 its internal classes.
 
+If you use PeriX in your research, please [cite the framework paper](#citation).
+
 ## Public release scope
 
 This release contains only the element formulations and supporting systems
@@ -414,6 +416,16 @@ geometrically under `Presets`:
 - `PERIX_ASSEMBLE_TIMING=1` prints CPU assembly breakdowns, and
   `PERIX_CUDSS_TIMING=1` prints cuDSS transfer/factor/solve timing. Disable
   diagnostic timing for production measurements.
+
+## Citation
+
+Peifu Cai, Yingjie Hao, Mengmeng Li, and Yang Bai.
+[PeriX: a CPU/GPU-accelerated peridynamic differential operator framework for
+massively parallel chemo-mechanical fracture simulation](https://www.sciencedirect.com/science/article/abs/pii/S004579492600458X).
+*Computers & Structures* **334** (2027), 108554.
+DOI [10.1016/j.compstruc.2026.108554](https://doi.org/10.1016/j.compstruc.2026.108554).
+
+[BibTeX](CITATION.bib) · [Citation File Format](CITATION.cff)
 
 ## Funding
 This project is supported by:
