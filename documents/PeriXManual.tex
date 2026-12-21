@@ -2,7 +2,8 @@
 % PeriX -- Reference Manual
 % Peridynamic Differential Operator framework for multiphysics
 % Author: Yang Bai / MMLab
-% License: GNU GPLv3
+% License: MIT + NO CLAUDE License (MITNC-1.0)
+% SPDX-License-Identifier: LicenseRef-MITNC-1.0
 %==================================================================
 \documentclass[11pt,a4paper]{article}
 
@@ -164,7 +165,7 @@
 
 \begin{abstract}
 \noindent
-\PeriX{} is an open-source C++20 framework for solving steady and
+\PeriX{} is a C++20 framework for solving steady and
 transient multiphysics problems by means of the
 \emph{Peridynamic Differential Operator} (PDDO). The PDDO is a
 nonlocal collocation-style method due to E.~Madenci and co-workers
@@ -190,7 +191,7 @@ source code of the release.
 \begin{tabular}{ll}
 \toprule
 Repository & \url{https://github.com/MatMechLab/PeriX} \\
-License    & GNU General Public License v3.0 (GPLv3) \\
+License    & MIT + NO CLAUDE License (MITNC-1.0) \\
 Language   & C++20 (CMake $\geq$ 3.21) \\
 Input      & a single JSON file (\code{perix -i input.json}) \\
 Output     & VTK \code{.vtu}/\code{.pvd} and/or ExodusII \code{.e} \\
@@ -1848,7 +1849,9 @@ cd build && ctest -j 16 --output-on-failure
 \section{License and Citation}
 %==================================================================
 
-\PeriX{} is distributed under the GNU General Public License v3.0.
+\PeriX{} is distributed under the MIT + NO CLAUDE License (MITNC-1.0).
+See \code{LICENSE} for the full terms, including the exclusions in Section~2.
+
 The PDDO method is due to Madenci and co-workers; the standard
 references are:
 

@@ -425,5 +425,7 @@ This project is supported by:
   
 ## License
 
-PeriX is licensed under GNU GPLv3; see `LICENSE`. Vendored and optional
-third-party dependencies retain their own licenses.
+PeriX is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Section 2 defines the excluded parties and uses.
+
+Vendored and optional third-party dependencies retain their own licenses.

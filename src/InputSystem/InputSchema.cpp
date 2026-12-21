@@ -1,7 +1,8 @@
 //****************************************************************
 //* This file is part of the PeriX framework
 //* Peridynamics framework for multiphysics simulation (X)
-//* Licensed under GNU GPLv3, please see LICENSE for details
+//* MIT + NO CLAUDE License (MITNC-1.0). See LICENSE for details.
+//* SPDX-License-Identifier: LicenseRef-MITNC-1.0
 //****************************************************************
 
 #include "InputSystem/InputSchema.h"

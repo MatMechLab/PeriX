@@ -3,8 +3,8 @@
 //* Peridynamics framework for multiphysics simulation (X)
 //* All rights reserved, Yang Bai/MM-Lab@CopyRight 2026-present
 //* https://github.com/MatMechLab/PeriX
-//* Licensed under GNU GPLv3, please see LICENSE for details
-//* https://www.gnu.org/licenses/gpl-3.0.en.html
+//* MIT + NO CLAUDE License (MITNC-1.0). See LICENSE for details.
+//* SPDX-License-Identifier: LicenseRef-MITNC-1.0
 //****************************************************************
 
 #include <algorithm>
